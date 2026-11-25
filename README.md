@@ -66,7 +66,7 @@
 
 Abcuro is a clinical-stage biotechnology company headquartered in Newton, Massachusetts, developing first-in-class immunotherapies that precisely modulate highly cytotoxic T cells for autoimmune disease and cancer. Its lead candidate, ulviprubart (ABC008), is a monoclonal antibody targeting KLRG1 that selectively depletes highly cytotoxic T cells, evaluated in the registrational Phase 2/3 MUSCLE study in inclusion body myositis (IBM) and in T cell large granular lymphocytic leukemia (T-LGLL) and mature T and NK cell lymphomas. Abcuro publishes no commercial developer platform or product API; its only machine-readable surface is the public WordPress REST API behind abcuro.com, which anonymously serves the corporate content graph — press releases, pipeline and science pages, scientific publications, leadership and board people records, investor records, and media assets — and is catalogued here as a read-only content API rather than a product API.
 
-**Areas:** Biotechnology · Pharmaceuticals · Immunology · Autoimmune Disease · Oncology · Clinical Trials · Life Sciences · Drug Development · Healthcare · content-api · WordPress
+**Areas:** Biotechnology · Pharmaceuticals · Immunology · Autoimmune Disease · Oncology · Clinical Trials · Life Sciences · Drug Development · Healthcare · Content API · WordPress
 
 ## Abcuro on APIs.io
 
@@ -136,7 +136,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 20.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 21.7** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
@@ -145,9 +145,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 4.5 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 37.5 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
-**Agent readiness 8.1** — agent-aware
+**Agent readiness 8.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -170,8 +170,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 19.5** — Health
+**Regulatory alignment 14.8** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/abcuro/](https://apis.io/providers/abcuro/).
 
